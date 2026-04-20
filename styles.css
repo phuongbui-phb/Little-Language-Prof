@@ -1,0 +1,177 @@
+:root {
+  --bg-start: #ffec99;
+  --bg-end: #ffd8a8;
+  --card: #fff9db;
+  --ink: #5f370e;
+  --primary: #fa5252;
+  --primary-dark: #e03131;
+  --accent: #f08c00;
+  --accent-dark: #e67700;
+  --sun: #fcc419;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+  color: var(--ink);
+  background: linear-gradient(135deg, var(--bg-start), var(--bg-end));
+  min-height: 100vh;
+}
+
+.app-shell {
+  max-width: 980px;
+  margin: 0 auto;
+  padding: 2rem 1rem 3rem;
+  display: grid;
+  gap: 1rem;
+}
+
+.hero {
+  background: linear-gradient(100deg, #ff6b6b, #ff922b, #ffd43b);
+  color: #fff;
+  border-radius: 16px;
+  padding: 1.25rem 1rem;
+  box-shadow: 0 10px 30px rgba(224, 49, 49, 0.25);
+}
+
+.hero h1 {
+  margin: 0;
+  font-size: 1.8rem;
+}
+
+.hero p {
+  margin: 0.5rem 0 0;
+}
+
+.card {
+  background: var(--card);
+  border: 2px solid #ffe066;
+  border-radius: 16px;
+  padding: 1rem;
+}
+
+h2 {
+  margin: 0 0 0.8rem;
+}
+
+.row {
+  display: grid;
+  gap: 0.35rem;
+  margin-bottom: 0.75rem;
+}
+
+label {
+  font-weight: 600;
+}
+
+select,
+input,
+button {
+  font: inherit;
+}
+
+select,
+input {
+  border-radius: 10px;
+  border: 2px solid #ffd43b;
+  padding: 0.65rem 0.75rem;
+}
+
+button {
+  border: none;
+  border-radius: 999px;
+  padding: 0.62rem 1rem;
+  cursor: pointer;
+  font-weight: 700;
+  transition: transform 80ms ease, filter 120ms ease;
+}
+
+button:hover {
+  filter: brightness(0.97);
+}
+
+button:active {
+  transform: translateY(1px);
+}
+
+.primary {
+  background: var(--primary);
+  color: #fff;
+}
+
+.primary:hover {
+  background: var(--primary-dark);
+}
+
+.accent {
+  background: var(--accent);
+  color: #fff;
+}
+
+.accent:hover {
+  background: var(--accent-dark);
+}
+
+.status-pill {
+  display: inline-block;
+  background: var(--sun);
+  color: #5f3c00;
+  border-radius: 999px;
+  padding: 0.3rem 0.7rem;
+  font-weight: 700;
+  margin-bottom: 0.8rem;
+}
+
+.chat-log {
+  min-height: 220px;
+  max-height: 320px;
+  overflow-y: auto;
+  border: 2px dashed #ffd43b;
+  border-radius: 12px;
+  padding: 0.75rem;
+  background: #fffef4;
+  margin-bottom: 0.75rem;
+}
+
+.msg {
+  margin: 0 0 0.65rem;
+  line-height: 1.35;
+}
+
+.msg strong {
+  color: #d9480f;
+}
+
+.input-row,
+.action-row {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.input-row {
+  margin-bottom: 0.5rem;
+}
+
+.input-row input {
+  flex: 1;
+}
+
+.action-row button {
+  background: #ffe066;
+  color: #70480b;
+}
+
+@media (min-width: 760px) {
+  .app-shell {
+    grid-template-columns: 1fr 1.5fr;
+    align-items: start;
+  }
+
+  .hero {
+    grid-column: 1 / -1;
+  }
+}
